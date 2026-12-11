@@ -1,4 +1,4 @@
-# Olá, eu sou a Fernanda Baptista 👋
+# Olá, eu sou a Fernanda Batista 👋
 
 Executiva de Contas B2B, estudante de ADS e construindo software de verdade — do zero.
 
