@@ -9,8 +9,8 @@ Trabalho com vendas consultivas, gestão de carteira e CRM, e estou usando essa 
 ### AUDENT
 Plataforma para clínicas odontológicas recuperarem orçamentos não fechados, organizarem a carteira de pacientes, acompanharem o financeiro e não perderem horários na agenda.
 
-- Já está no ar e funcionando: https://audent.vercel.app
-- Instagram: [@audent.br](https://www.instagram.com/audent.br/)
+- Já está no ar e funcionando: https://www.audent.com.br
+- Instagram: [@audent.oficial](https://www.instagram.com/audent.oficial/)
 - Construída do zero: arquitetura, banco de dados com isolamento entre clínicas, login, pipeline de vendas, recuperação de orçamentos, financeiro, agenda com lista de espera e agendamento online
 - Em validação com os primeiros dentistas
 
